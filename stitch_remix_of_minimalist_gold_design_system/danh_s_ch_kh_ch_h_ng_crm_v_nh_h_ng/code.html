@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#e2d9cf",
+                    "on-primary-container": "#4b3400",
+                    "surface-container-highest": "#eae1d7",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#fcf2e8",
+                    "on-background": "#1f1b15",
+                    "on-secondary-container": "#696255",
+                    "on-tertiary-fixed": "#001c3b",
+                    "on-primary-fixed": "#271900",
+                    "primary-fixed": "#ffdea6",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#d2c5b1",
+                    "on-tertiary-container": "#00386e",
+                    "inverse-on-surface": "#f9efe5",
+                    "secondary": "#645e51",
+                    "surface": "#fff8f3",
+                    "primary": "#7b5800",
+                    "tertiary-fixed-dim": "#a7c8ff",
+                    "surface-variant": "#eae1d7",
+                    "secondary-fixed": "#ece1d1",
+                    "inverse-surface": "#343029",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#f1bf5e",
+                    "background": "#fff8f3",
+                    "on-error": "#ffffff",
+                    "tertiary": "#355f99",
+                    "on-secondary-fixed-variant": "#4c463a",
+                    "on-primary-fixed-variant": "#5d4200",
+                    "on-secondary-fixed": "#201b11",
+                    "primary-container": "#c89a3d",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#f1bf5e",
+                    "outline": "#817665",
+                    "surface-tint": "#7b5800",
+                    "surface-bright": "#fff8f3",
+                    "on-tertiary-fixed-variant": "#17477f",
+                    "on-surface": "#1f1b15",
+                    "surface-container": "#f6ece2",
+                    "secondary-container": "#e9dece",
+                    "surface-container-high": "#f0e7dc",
+                    "secondary-fixed-dim": "#cfc5b6",
+                    "on-surface-variant": "#4f4637",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#d5e3ff",
+                    "tertiary-container": "#7ba3e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "80px",
+                    "element-gap": "16px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "container-padding-mobile": "24px",
+                    "container-padding-desktop": "64px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "300"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "300"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #fff8f3; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-card { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.6); }
+        .sidebar-glass { background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="text-on-background min-h-screen overflow-x-hidden">
+<!-- Global Navigation Shell -->
+<aside class="fixed left-0 top-0 h-screen w-[240px] border-r border-white/60 bg-white/15 backdrop-blur-[12px] flex flex-col py-gutter z-50">
+<div class="px-6 mb-10">
+<h1 class="font-headline-md text-headline-md text-primary font-bold">Vĩnh Hưng</h1>
+<p class="text-on-surface-variant font-label-sm text-label-sm opacity-70">Bird's Nest CRM</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="text-on-surface-variant hover:bg-white/10 px-4 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-body-md text-body-md">Tổng quan</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 px-4 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-body-md text-body-md">Cơ hội</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 px-4 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-body-md text-body-md">Công việc</span>
+</a>
+<!-- Active Tab: Khách hàng -->
+<a class="bg-primary/10 text-primary border-l-4 border-primary px-4 py-3 flex items-center gap-3 transition-all active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="font-body-md text-body-md font-medium">Khách hàng</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 px-4 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-body-md text-body-md">Thanh toán</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 px-4 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-body-md text-body-md">Cài đặt</span>
+</a>
+</nav>
+<div class="px-6 mt-auto">
+<div class="flex items-center gap-3 p-2 rounded-xl hover:bg-white/10 cursor-pointer transition-colors">
+<img alt="User Avatar" class="w-8 h-8 rounded-full border border-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsjXecdX5gmh0JCJDHO_vXzQb0PBpLvc1kaBPOdRRwH3QFiVnHyzkEsHVxxzhiM1GJVa696ItR27fGS4D79s75umNtxr84GC9BiMJm6ihc_EgTibKWHaP3cWtWwqV-QvnfE38iqZ6uRptc69YNswjAEMAldSPIP-nKlLEQg3wJ1rfuIdsPvTeJv390ccZm7k6PV3skMkL8pUw9vJdh519zayoBnFa-b_xRaiz4jzL-qV6-xHK1YXroHaiZaniCpYFmxNT2-saZ1mWS"/>
+<div class="overflow-hidden">
+<p class="font-label-md text-label-md truncate">Admin Vĩnh Hưng</p>
+</div>
+</div>
+</div>
+</aside>
+<header class="fixed top-0 right-0 h-[64px] z-40 bg-white/15 backdrop-blur-[12px] border-b border-white/60 flex justify-between items-center px-gutter w-[calc(100%-240px)] ml-[240px]">
+<h2 class="font-headline-md text-headline-md text-primary font-medium">Danh sách khách hàng</h2>
+<div class="flex items-center gap-6">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</div>
+<img alt="Yến Sào Vĩnh Hưng Logo" class="w-8 h-8 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKMw_1vuHijiw3PGKZcLWVpMBCbVPtt3RTrWpUT4-DDOyRryg7KWd66Vlu3eEE7CFc_HpZ9oqH2UfpNHev4_6PEQo5SdLVzA8prQjd5OV8mHQyrGXAPVEHWdFh-uG5SjOrZXYtYMC_GDa6ng-BQ5i9SGak1u89pz0o4XT21sCCFKZGHxq9MoRApzt_SYZ5bTbDnDpDn1luwhufM0jvS96VfS6mQT3YaThQXluPHqURPUAwB-O_3SYbVLWh6JD3qJbkUA2AZMQ7aYmu"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-[240px] pt-[64px] min-h-screen p-10 flex gap-8">
+<div class="flex-1 max-w-[calc(100%-432px)]">
+<!-- Top Actions Bar -->
+<div class="flex justify-between items-center mb-10">
+<div class="relative w-[480px]">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full h-12 pl-12 pr-4 bg-white/50 backdrop-blur-md border border-outline-variant rounded-[10px] focus:ring-1 focus:ring-primary/50 focus:border-primary outline-none transition-all font-body-md text-body-md" placeholder="Tìm kiếm khách hàng, số điện thoại..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="h-12 px-6 border border-primary-container text-primary-container rounded-lg hover:bg-primary-container/5 transition-colors font-label-md text-label-md flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="file_upload">file_upload</span>
+                        Import CSV
+                    </button>
+<button class="h-12 px-6 bg-primary-container text-white rounded-lg hover:bg-primary/90 transition-colors font-label-md text-label-md flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                        Thêm Khách Hàng
+                    </button>
+</div>
+</div>
+<!-- Data Table Card -->
+<div class="glass-card rounded-[16px] overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant/30">
+<th class="px-8 py-5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Họ tên &amp; SĐT</th>
+<th class="px-6 py-5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Phân khúc</th>
+<th class="px-6 py-5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Quan tâm</th>
+<th class="px-6 py-5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Giá trị cơ hội</th>
+<th class="px-6 py-5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Người phụ trách</th>
+<th class="px-8 py-5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Ngày tạo</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<!-- Row 1 (Active) -->
+<tr class="bg-primary/5 cursor-pointer hover:bg-primary/10 transition-colors group">
+<td class="px-8 py-6">
+<p class="font-body-md text-body-md font-medium text-on-surface">Nguyễn Thị Lan</p>
+<p class="text-label-sm text-outline">0901 234 567</p>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-label-sm font-medium">VIP</span>
+</td>
+<td class="px-6 py-6 font-body-md text-body-md text-on-surface-variant">Yến chưng</td>
+<td class="px-6 py-6 font-body-md text-body-md font-semibold text-primary-container">15.500.000đ</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<img alt="Avatar" class="w-6 h-6 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7nPcvA46GWLqIRy0BUJGMN4EbiDW2qtQgv7W1WlgW4WLcep6JhzJ97QvZfQUW944nrgUbKju-TX3qBYen8Lf8XoLoDiLU-hUwJMzxDBWgo_OsFlaZGyo87vgQgWArxFIeEOtx_WOH_F29ib8RDQcmnI7UjFi6GoVXByBWZjyjfMhIpokQXc1n5dEl-2eioJEJEp0yHZgXiYEdYvPI1cZ7xs1xkcc8Rv9rqHxBgjSIHwmG1X1lPJD2ZW0O5597V2wgldWVAt4svDfl"/>
+<span class="text-body-md">Hoàng Linh</span>
+</div>
+</td>
+<td class="px-8 py-6 text-label-md text-outline">12/05/2024</td>
+</tr>
+<!-- Row 2 -->
+<tr class="cursor-pointer hover:bg-primary/5 transition-colors group">
+<td class="px-8 py-6">
+<p class="font-body-md text-body-md font-medium text-on-surface">Trần Văn An</p>
+<p class="text-label-sm text-outline">0912 345 678</p>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-secondary-container/50 text-secondary rounded-full text-label-sm font-medium">Đại lý</span>
+</td>
+<td class="px-6 py-6 font-body-md text-body-md text-on-surface-variant">Yến thô</td>
+<td class="px-6 py-6 font-body-md text-body-md font-semibold text-primary-container">42.000.000đ</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<img alt="Avatar" class="w-6 h-6 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXgWx2qNPWg9_rcXIhi1v0PVa4zZmppgNbbcHQVs_bSlUZTgk9HCdXLCx_qB6Zr00oXpHSO8ogJ3nfRkGj3-0KiQbxLJhhBB-6vyAnzMLNAr6P9H2dt0mYBvstRcch_WMZq5jK4mAUFurzaiM-NfromNKuFlyiAQSp19WTarb8lwT0csxGpEkJqOh8vbLmJMiEAKDCUGqmPv_PnJvX1CdpgFVfWVua5M5r2DkSGfLXg2IRBHMhr0KnkLLizJpBI4_P8MAteWeCgLX1"/>
+<span class="text-body-md">Minh Quân</span>
+</div>
+</td>
+<td class="px-8 py-6 text-label-md text-outline">10/05/2024</td>
+</tr>
+<!-- Row 3 -->
+<tr class="cursor-pointer hover:bg-primary/5 transition-colors group">
+<td class="px-8 py-6">
+<p class="font-body-md text-body-md font-medium text-on-surface">Lê Thị Bích</p>
+<p class="text-label-sm text-outline">0987 654 321</p>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-label-sm font-medium">Khách lẻ</span>
+</td>
+<td class="px-6 py-6 font-body-md text-body-md text-on-surface-variant">Yến chưng</td>
+<td class="px-6 py-6 font-body-md text-body-md font-semibold text-primary-container">2.850.000đ</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<img alt="Avatar" class="w-6 h-6 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWfk2i8_8Yd8nkC4pezcVs0hB7LObf8qXDrWltOs8-UKmhXOad7WoMK2BxNs0Kb4_xPguhQC1PHNCdFIsHLhKaApqBUfr4NGUAaKDeBH5M-2stopdx0ptjx53dhB3JPpKyMXnfzH9aZRmp4QlaPl3mnsNcm96ewnrnynfj8Vm9IGOktZf_qLnTO5J3bfnbkwO0y0vFCrEL_YCUXSfzlj9p0N1_Pj9pf7QtdU-r0c9f2TcBprNBAtLRaCenBFNxmCx86IwI8Qu7C_N_"/>
+<span class="text-body-md">Hoàng Linh</span>
+</div>
+</td>
+<td class="px-8 py-6 text-label-md text-outline">08/05/2024</td>
+</tr>
+<!-- Row 4 -->
+<tr class="cursor-pointer hover:bg-primary/5 transition-colors group">
+<td class="px-8 py-6">
+<p class="font-body-md text-body-md font-medium text-on-surface">Phạm Đức Huy</p>
+<p class="text-label-sm text-outline">0933 111 222</p>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-label-sm font-medium">VIP</span>
+</td>
+<td class="px-6 py-6 font-body-md text-body-md text-on-surface-variant">Yến thô cao cấp</td>
+<td class="px-6 py-6 font-body-md text-body-md font-semibold text-primary-container">65.000.000đ</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<img alt="Avatar" class="w-6 h-6 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_TF2P3CSQu1nG8-usRAMN1c-7xmito35j_s6ArcUcS3rKVi7Fy1cM50Crh-wUAbPJYnp09AJo0sWz_zknu7hD_zwfPbLRaeqj3JDZvoXk-CV50x7f2tRude2Jr9brz05cquFgjHotIIskIwxPvsKhURjrdMdjPB3YYgHYQh50rsHYWZcZaGNUlC7eXizksGq9pW14Tx4TWVgR0w5H8hFkYZW5x3hcxqaYBK8_QUcuB-H7NN3_kHBw5RtrU4CUNfP8rcWLakrNUekE"/>
+<span class="text-body-md">Thanh Trâm</span>
+</div>
+</td>
+<td class="px-8 py-6 text-label-md text-outline">05/05/2024</td>
+</tr>
+<!-- Row 5 -->
+<tr class="cursor-pointer hover:bg-primary/5 transition-colors group">
+<td class="px-8 py-6">
+<p class="font-body-md text-body-md font-medium text-on-surface">Võ Hoàng Yến</p>
+<p class="text-label-sm text-outline">0966 444 555</p>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-secondary-container/50 text-secondary rounded-full text-label-sm font-medium">Đại lý</span>
+</td>
+<td class="px-6 py-6 font-body-md text-body-md text-on-surface-variant">Yến tinh chế</td>
+<td class="px-6 py-6 font-body-md text-body-md font-semibold text-primary-container">12.200.000đ</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<img alt="Avatar" class="w-6 h-6 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzcbzVpsl63kzIDcug0LHKYmbPE9wG2FpV2HoglbDRvuW-b2OaLqX0v7kgbSnDRp_oi8JcJ4alUw-DtyTycKS-pnKgqlOBz5Ue5pk07k4q93X0iSAUjJQ9lfMXGPR6MhUOOQbv2aQ_bGDCZI_58MWdtwTngKqQziWIQumwfUKHWSEUX0tPiPa6zWnEE5aAqP2i4xKI54JAWU7lXodConrqB0AEFUvvclVTyuX7EY-_uWoB_jFd0qC43-d30BPx2YboKRgumJYTJMS9"/>
+<span class="text-body-md">Minh Quân</span>
+</div>
+</td>
+<td class="px-8 py-6 text-label-md text-outline">01/05/2024</td>
+</tr>
+<!-- Row 6 -->
+<tr class="cursor-pointer hover:bg-primary/5 transition-colors group">
+<td class="px-8 py-6">
+<p class="font-body-md text-body-md font-medium text-on-surface">Đặng Nam Khánh</p>
+<p class="text-label-sm text-outline">0977 888 999</p>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-label-sm font-medium">Khách lẻ</span>
+</td>
+<td class="px-6 py-6 font-body-md text-body-md text-on-surface-variant">Yến chưng đường phèn</td>
+<td class="px-6 py-6 font-body-md text-body-md font-semibold text-primary-container">1.500.000đ</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<img alt="Avatar" class="w-6 h-6 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7qUmaLPAGJ5e1omFqoBDB0r7sAHYlrZHjErfFAzAIf4-wOXmrpn0pSU9C7tWZ87LSkiXosBO4pW4z14lPpBvmEtnlBgdiYQNO6G4DyF3rSvjwZra83DS_8KhVXkOJaIjhAseS57IEfHJxZrxql0bQ2KeMwq37pnOfdfIKeAHSkrMSkoyCFjJ7iEwdsRZg_V-432mrQpSSS8doLIFOHVy08SkrPxZu0C8JDl2w-t6JIUF5FqGPdgojtTCxL8Duxx_8M-fUfLSS0mC6"/>
+<span class="text-body-md">Thanh Trâm</span>
+</div>
+</td>
+<td class="px-8 py-6 text-label-md text-outline">28/04/2024</td>
+</tr>
+</tbody>
+</table>
+<div class="px-8 py-6 bg-white/30 flex justify-between items-center border-t border-outline-variant/20">
+<p class="text-label-md text-outline">Hiển thị 6 trong 1,240 khách hàng</p>
+<div class="flex gap-2">
+<button class="p-2 rounded-lg border border-outline-variant hover:bg-white transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="p-2 rounded-lg border border-outline-variant hover:bg-white transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Detail Panel (Right Slide-in) -->
+<aside class="w-[400px] h-[calc(100vh-144px)] glass-card rounded-[16px] sticky top-[104px] overflow-hidden flex flex-col">
+<div class="p-8 border-b border-outline-variant/30 bg-primary/5">
+<div class="flex justify-between items-start mb-6">
+<img alt="Customer Profile Image" class="w-20 h-20 rounded-2xl border-2 border-white shadow-sm" data-alt="A professional and warm studio portrait of a middle-aged Vietnamese woman with elegant attire, radiating trust and sophistication. The background is a soft, out-of-focus luxury interior with warm lighting, matching the cream and gold color palette of a premium bird's nest brand. The mood is serene, high-end, and customer-centric." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD01pxP0C3p5aIVeNRjPgRTiystfdTx8FG6PJNFg8pSe3Qhs2wODkKgLvKyIGNok1kiCRbXrFnnwCUFvI3Dtnxh5cV97W4NqJvCDU0FXNPxg5V6C1PHlxf18SKxC0leMJ_wSJ-zpIdGi-AterMLd9bGr97VcaSw7RUVHfERwMO60VsMIF-VQ4wCBNa-iAFF4cBBa31AdAKEP6lz6BMsSOWoPIXqWpXIP4tjkRQXusO0-TuwM9vGOhSTd7xAy7dyRCXmmAy63NbjNnXe"/>
+<div class="flex gap-2">
+<button class="p-2 rounded-lg bg-white/80 border border-outline-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+<button class="p-2 rounded-lg bg-white/80 border border-outline-variant hover:text-error transition-all">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Nguyễn Thị Lan</h3>
+<span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-label-sm font-semibold uppercase tracking-wider">Khách hàng VIP</span>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto p-8 space-y-10 custom-scrollbar">
+<!-- Customer Info -->
+<section>
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4 opacity-50">Thông tin cơ bản</h4>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-outline" data-icon="call">call</span>
+<p class="font-body-md text-body-md text-on-surface">0901 234 567</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-outline" data-icon="mail">mail</span>
+<p class="font-body-md text-body-md text-on-surface">lan.nguyen@email.com</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-outline" data-icon="location_on">location_on</span>
+<p class="font-body-md text-body-md text-on-surface">Phú Mỹ Hưng, Quận 7, TP.HCM</p>
+</div>
+</div>
+</section>
+<!-- Activity Timeline -->
+<section>
+<div class="flex justify-between items-center mb-6">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest opacity-50">Lịch sử tương tác</h4>
+<button class="text-primary text-label-sm font-medium hover:underline">Xem tất cả</button>
+</div>
+<div class="space-y-6 relative before:content-[''] before:absolute before:left-3 before:top-2 before:bottom-2 before:w-[1px] before:bg-outline-variant">
+<div class="relative pl-10">
+<span class="absolute left-0 top-0 w-6 h-6 bg-tertiary-container text-white rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]" data-icon="call" style="font-variation-settings: 'FILL' 1;">call</span>
+</span>
+<p class="text-label-md font-medium text-on-surface">Gọi điện tư vấn Yến sào</p>
+<p class="text-label-sm text-outline mb-2">Hôm qua, 14:30 - Bởi Hoàng Linh</p>
+<p class="text-body-md text-on-surface-variant italic bg-white/40 p-3 rounded-lg border border-outline-variant/30">"Khách quan tâm đến quà biếu cho người già, cần tư vấn loại ít đường."</p>
+</div>
+<div class="relative pl-10">
+<span class="absolute left-0 top-0 w-6 h-6 bg-primary-container text-white rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]" data-icon="chat" style="font-variation-settings: 'FILL' 1;">chat</span>
+</span>
+<p class="text-label-md font-medium text-on-surface">Nhắn tin Zalo</p>
+<p class="text-label-sm text-outline">12/05/2024, 09:15 - Bởi Hoàng Linh</p>
+</div>
+</div>
+</section>
+<!-- Tasks -->
+<section>
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4 opacity-50">Công việc liên quan</h4>
+<div class="space-y-3">
+<div class="flex items-center gap-3 p-4 bg-white/50 border border-outline-variant/30 rounded-xl">
+<span class="material-symbols-outlined text-outline" data-icon="check_box_outline_blank">check_box_outline_blank</span>
+<div>
+<p class="text-body-md font-medium text-on-surface">Gửi báo giá yến tinh chế</p>
+<p class="text-label-sm text-error">Hết hạn: 15:00 hôm nay</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-4 bg-white/50 border border-outline-variant/30 rounded-xl">
+<span class="material-symbols-outlined text-outline" data-icon="check_box_outline_blank">check_box_outline_blank</span>
+<div>
+<p class="text-body-md font-medium text-on-surface">Kiểm tra đơn hàng vận chuyển</p>
+<p class="text-label-sm text-outline">Dự kiến: Ngày mai</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Quick Actions Footer -->
+<div class="p-6 bg-white/50 border-t border-outline-variant/30 grid grid-cols-2 gap-4">
+<button class="h-11 flex items-center justify-center gap-2 border border-primary text-primary rounded-lg font-label-md hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined" data-icon="add_call">add_call</span>
+                    Gọi ngay
+                </button>
+<button class="h-11 flex items-center justify-center gap-2 bg-primary-container text-white rounded-lg font-label-md hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined" data-icon="task_alt">task_alt</span>
+                    Tạo việc
+                </button>
+</div>
+</aside>
+</main>
+</body></html>

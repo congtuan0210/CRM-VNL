@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#e9dece",
+                        "secondary": "#645e51",
+                        "on-secondary-fixed": "#201b11",
+                        "on-background": "#1f1b15",
+                        "tertiary-container": "#7ba3e1",
+                        "surface-container-low": "#fcf2e8",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#f1bf5e",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#4b3400",
+                        "inverse-surface": "#343029",
+                        "primary-container": "#c89a3d",
+                        "tertiary-fixed-dim": "#a7c8ff",
+                        "secondary-fixed-dim": "#cfc5b6",
+                        "primary-fixed": "#ffdea6",
+                        "on-tertiary-container": "#00386e",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#271900",
+                        "on-tertiary-fixed": "#001c3b",
+                        "on-surface": "#1f1b15",
+                        "on-secondary-container": "#696255",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#817665",
+                        "inverse-primary": "#f1bf5e",
+                        "surface-container-high": "#f0e7dc",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#17477f",
+                        "surface-container": "#f6ece2",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#eae1d7",
+                        "surface-dim": "#e2d9cf",
+                        "background": "#fff8f3",
+                        "surface-container-highest": "#eae1d7",
+                        "inverse-on-surface": "#f9efe5",
+                        "primary": "#7b5800",
+                        "outline-variant": "#d2c5b1",
+                        "tertiary-fixed": "#d5e3ff",
+                        "surface": "#fff8f3",
+                        "tertiary": "#355f99",
+                        "surface-bright": "#fff8f3",
+                        "secondary-fixed": "#ece1d1",
+                        "on-primary-fixed-variant": "#5d4200",
+                        "on-surface-variant": "#4f4637",
+                        "on-secondary-fixed-variant": "#4c463a",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#7b5800"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "element-gap": "16px",
+                        "gutter": "24px",
+                        "section-gap": "80px",
+                        "unit": "8px",
+                        "container-padding-mobile": "24px",
+                        "container-padding-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "300"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "300"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        .sidebar-glass {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-screen w-[240px] border-r border-white/60 sidebar-glass flex flex-col py-gutter z-50">
+<div class="px-6 mb-10 flex flex-col items-start">
+<img alt="Yến Sào Vĩnh Hưng Logo" class="h-12 w-auto mb-2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAAB4CAYAAADc36SXAAAQAElEQVR4AeydC5gcVZXHz7k9M0kIGkCDiqAsZl3Nksd0EzLdmekeEQUUFR9IFNYHGh4+PlZxwdVFUNGPxyLurmYJIC4orwjoGgFF+ZzpyXRPAt0zCW4QjesDP1kFeWYgyUzX2XN7ZpLuqp7p7pl+VM38+6vbdR/n3nvqd2/VqVuPW4bwAwEQAAEQAIFpEIABmQY0ZAEBEAABECCCAUEvAIFmEUC9IBBwAjAgAW9AqA8CIAACzSIAA9Is8qgXBEAABAJOIMAGJODkoT4IgAAIBJwADEjAGxDqgwAIgECzCMCANIs86gWBABOA6iBgCcCAWApwIAACIAACVROAAakaGTKAAAiAAAhYAjAglkKjHeoDARAAgVlAAAZkFjQiNgEEQAAEmkEABqQZ1FEnCIBAswig3hoSgAGpIUwUBQIgAAJziQAMyFxqbWwrCIAACNSQAAxIDWHOhaKwjSAAAiAwQQAGZIIE1iAAAiAAAlURgAGpCheEQQAEQKBZBPxXLwyI/9oEGoEACIBAIAjAgASimaAkCIAACPiPAAyI/9oEGtWHAEoFARCoMQEYkBoDRXEgAAIgMFcIwIDMlZbGdoIACIBAjQlUbEBqXC+KAwEQAAEQCDgBGJCANyDUBwEQAIFmEYABaRZ51AsCFROAIAj4kwAMiD/bBVqBAAiAgO8JwID4vomgIAiAAAj4k8BcMCD+JA+tQAAEQCDgBGBAAt6AUB8EQAAEmkUABqRZ5FEvCMwFAtjGWU0ABmRWNy82DgRAAATqRwAGpH5sUTIIgAAIzGoCMCC+bl4oBwIgAAL+JQAD4t+2gWYgAAIg4GsCMCC+bh4oBwIg0CwCqLc8ARiQ8owgAQIgAAIgUIIADEgJKIgCARAAARAoTwAGpDwjSEyHAPKAAAjMegIwILO+ibGBIAACIFAfAjU3IPFo+OpELCJut2bVir+vzybsLzURjXzfXW88FvnJhEQkEjkgHgsfF4+1X5iIhdd1daxcM5HmXifWhLt0W3omXHds5Uq3TKPD8Y7wuxIutqrftxqtx3Tri0cjm936d8UiV023vMnyaT03uuuJxyI/mEwe8SAwywg0bHNqbkByZvSaUtqHWlrOKBVfq7jOzmUHC9FbPeU5coON0wPKuQvb6Akmvp/JXEbE1xoTsge0wa5Y+1oiYir4OcKnMHNiwjkjo38tSIYXBEAABOY8gZobkP7+7Y8QyYCbLBNZA6Ird0ptwibX9gFmanWV9sTwCN+ViIav0Pj1mr5A1+5lpSFzayIa+UNcR0/5s/xo5EssdM6EoBqm55IP/OLRiTDWIAACIAACRDU3IONQ82f94/6xFdPhXdH2+FigLv8fdJfqEN20sFWWEPOn3WmesOrHzP/Ihu8kpouY6YB9MkI37/PDM+sJYANBAAQqI1AXA/LUrtFbSGTYrYJhY0ch7ugZh3XU8Ho94Le7C3J45FqN/2eND6nLLyLyDd5Di5ly7er/pkbuVjf5IvSM2UsXTS6AFBAAARCYmwTqYkC2b98+rGfxG91IheTdeiPbfZnJLVZ1mJnWlci0OX85jen1+9KEfplMZz/Zk8k80ZMaGlL/J14YHT5cjd2VIvT8PrkJj8jvc4680cpPRGENAiAAAiAwRqD2BmSsXD0mO9ePe/etmPjgA+Y579gXURuPEc7fXykqzXEk/3SS3r/4k440evOO5c4iIQ1s3frLv/amsxfoKOPVDjmnqvxnyJFPq/89o2Z42eYt2YyKYQEBEAABEHARqJsBSaaHUnow/pWrPtKj/fvdcTMJxzvaT1bDtLioDL3s9NgTz95q45Kp7Dt0pNGdd6nsv9i4Us6OMvpSg3ckU5mregeyV/elBu/s73/kuVKyiAMBEAABEKC63UQfYyt03Zhn/78QnxyNLj1kf8wMfYY/4CmB6ZadO3fu8cQjAgRmNwFsHQg0lEDdRiB2K2S3c6PeWxix/gmn9ytaW2n+qRPhmaztux8k/HZ3GU5OSr6L4pZDGARAAARAYPoE6mpA+gYHHyeWH3rUYzrdEzeNCM61nm4NUmFWvdeR6duS3V4Y1wx/VyTyikRH+IJ4NHyNujsTsch98Vj4u4lo+Iqu2Mp3LF26tK1eenW1ty/W+s7Vev9D67xD/bbu2/LhaPjjecNbr8pRblMIdK0OL09EI1/SNv5WIhrepO6eRCx8g7b/JYlYe7TWSnV1RMJa/rquWPgriWhkYyIavlfDtr6LO1eHI7WuD+X5k0BdDUh+k3OO950Qoc74qqOPyKfP4M8wed79YOb8zfNyxcY7wu9NuKYF0Z1vQwX5vNOJHLv8bybydR674rWJaOT73CZ/JMOXqz5nq3uXpr+JiU8n5n8yFPrB4kXzn9T6169Z036YptVk6Y5GXpfQHdksMH/RAtdrvZ/QOt+tflv3afkw8zdCTtuT8Vj4tjVrIq/SNCxKIB6NLNP2KJqCJx4N92hS1UtXLHKVt6z2MycKstPkuNNtuHvp0gMnZCbW8Vjk32zaPhcN/24iza71JOVtqudWE+JtlH9/ic8k5pPVnUTEH9b2v5jIpBLRyKPxWPuF0ejhC2gGv/jqlW+Jx8JJYyhDdjYH4s8R06nEfKKGbX2XhEL8YCIW2dk1NsMD2V8iFl6XcO9vHeH9T0haIbjAEai7AUluGbpXiB4rJMP6o9Y2772LQqEyfjUA2vn4mGIx2fPUrpGbiuMaF4pHI+eFWkLbiclOgzI1W+aFRHRuyOHfFu5oGjetJd4R+bIwPUz5Hbl8EUx8Wsihh/TAcmp5aUj4jUAkEjkgEQtfqycpP9TdaVVZ/eyLsmQua+VDd8anceDuXrnyoLgaVA6F7ta+01W2PqLXmPwMD+FN3d1Hzq9AHiIBJDD1Qa42GyTkkHdUIDSzp7GYznSrJ8K3bbfvoLgTGhC2Z53M9HUinkdV/Ji5TXe073Z2tB9fLhszqS32SumB5AY2NOkTZt4cYzFa3ouJaaPq7p1DbEwE/z4kYA/IB86T+4m41PtPNNVPD/6Habv/tJqRr71aIAeEBpg5MVXZJdN0NCR7Dvm+CHmONYa5oD+XzI1InxPwNGpd9HVGbtB7E0WdRTvj0hlcKzV64PNcvhLJXVcX/csVGmo5zxAVTZei27tXd5pBPeTfqht+ua6/JyR/mqSokDFmQ3c3tUySno/W8jjvKfhTjmqI+cMFUWNekR8TyXXi0FWqy/1a91NjCd5/tUvXdnYuO9ibghi/ERBmI3tecisRd1DBT/vYc9o/+jXqehK5Wt2P1F96lgXmV4Yc81VNL7ussbNot87booJ/p67Uslv7do/Wp3WSveTnrdOOipk/T66fI+Lpzy4RBH1OQI979dcwuXX7b7Wn6BlTcV3G0LSmNtEz5pOYuOjdD92BftU3MGR3oOJKGhBi5vMKqsmpLpcP7+WDk+lMuDedeX8ylfmsrt87vIePVLmPSYm33pnoqNzuyIc0vdql6PKAGotrZWTPq3rT2ZN6U9mzkgOZzyTT2eOTqewhalDO0rqfdVfAxIcZp80zonPLIVxfAnsWPZsrVwMTHUF6iXRCTtvzSduu2scWaX/r7E1l1mnbf1rd2+wsCw7R1yZki9fygVgs8priOG+opbXlTq3zFe4Urfe3ksu9VetboH37DVqf1pl5gw2T47xF94Gid8C0jCPcZSAcfAINMSBjmMR7M51Jz54pNJZe+T+LeO6fMDllb4BXXsO0JR9hoaN1Z/5sJpN53l2Kxo3oDvaf4jirdAf0HshZpmVQichW9YQjzvFqLM6ebOZgNSjXGcmt0Lo9uukOfoItpNGOSaJd0fYv1tLplZEVjd6OaupzRukZERmbHYHk8Ym86fQfX5jwV7LWg/R/O6G9S2y7qrwG9b9gsbMs9KUy54sjawui81496eGQOJ79KJ84/peItr9PvZ6Rh+q+YXiv9vMtQ/doumfpHRi894mnX1imo5IrNbGsUVQZLAEl0DADsmuvuUOHus8UcmLiQzuj4TcVxpXzj11q4XcWyukBcYSfF6+BKhSqt19kODc6+vaedOaX5arq2zK4g8j5lFuO9RqzvTnqji8X1h1amJ2T+tKDnlGeO2/PwNDviMVOb+9KkviSJUuqun/jKmBaQe0DUcPmC7V0ROxrA9K3JbtdDX23dSz0INmf0J/tqgr3ixH58/s2b35o0kuTE2UlB7K36z7iebiEyUx50iBk7ESkVPjTS6E3q97nZEqcIBXK7dixY29vOnuB1lv1vbnCcuD3N4GGGRDtcCM69PZ04hDT6dUgCjlta5mpeEJGlrt6hoaerqacmssy37R567aiYftUdZh5T92i6aPqipaFLblXFkVUFOANPf2DYweiCuSN49zoFeN5hy1e9FpvPGLqSUCIXzJefllDMC6XX+mo4tKqRixMnk8S6Ojv8HxhJf7svQ/dz5a5k5y9I19wx00VTqYzlxHJtqlkAp82hzegYQbEMh7lETt9uvUWulPsUyWFEVP7xTPs5pzjfcpr6kJqnuo45Jk8cqpKenp+t1tHDp4di0P80qnylU7Lfad0fOnY/ChER0zuVOPQInccwvUjMP4yaf4gLVz5QVZHAU+Z+VnPxKBTaWqefiHlSWeatK+1hEKeSU+1v27Y/OBD/+spp0yEQ/SvZUSQHFACDTUgdnp17YQPFLPiA3N7D3lPcVzpUOcxy44i19Mnep31971bhn5GTfzpMP2FvoHMUNUqMHs/k5szRTfFy5aphiCZHkqXlXMJCJHHeOVCMCAuTHUNvvRFbcfrWX7+xT4mubvyyjjd00Oe0etU+Xt27Nil+54eywulJn/kXAydXChp/ezw7XZdretLZb+rebxPZ2kklmATaKgBGUflGS2YCt8JMW1tZ42XsW+lZ272zF+Ph/uiGu5hIvuYo2vnLK+GXv8uuidkc+SMVHUfQoj/R/OJuioXftidgR3xvAntlql12CH6Wm8qw7V0atA9l0prrfdMy+tqb19MxoyfmcuunBm1j91WWKy4TsIqzMbkOWEZHwW5C1C7xp6XE8XZs9MtWGlYjddDlcpCLjgEGm5Anh4e9Z6NML959eqjX1YGmx6n5R8KZbRTOjmm5t48zyskj+ZXVf7pUd/z1E1IqPj+Tpky9cz1yTIipZNF9ngSmEOeOETUnED3qqUvNwtMHzO/Pl+48JmV3AzPy9o/mV5/YyHP03ctLS2e/rZmTcQ+cttiq9rvZM9kT/ftl5ncx0zVj9AJP78TaLgBsW+K6xniRheY0Dwzz/OoYaFMZzR8AhMXzRvFRHf39w9O9nJeYfa6+tUQjNSqAr2+rZtVeWlCPD0DUnkVkKwRge417cckYpH10jr/11pk/vFYIfr33nTmexquZqlZfztkdNTT31pIXu1Vhq3O3uhKY4T/WKko5BpHYKY1NdyAWIXZiL3sZL0FTqZ8GitE7Ll57rDjuRxWUGADvXpu18DaiqsSXFsuBuLLEJO5QsTYS0/nEvHYpUKRGF0rlAAACudJREFUC5KpTOFLqFTJT8/m1e5UIjlNGRH7wmtxZpEZGRBhxzviLa4BoQASaIoB6e3P9glR0SOvzLxqsjdjly9fvpCYit/9IHqsLzW0yR/MxXMW5w+9oIVvCDDlH9e1l111lHn76Mjo0b3p7JXT0U+E6tzfzIs8ejENe+KqiRCTq0YcssEg0BQDYtHoDVvP6KHFoZJTeRy0sMWOTuZTwU93wm9rsOob15oHCwjUhsAkpRgpdUIhtwnRCTkzfFAylV3b/8A2+/DDJCU0N1oc8TzcIcReo1KNmiwHVSMO2WAQaJoBcfbIt0Wk2AAYen9pbMWXr0R/IcdpzsSJpRVE7CwkoKPi0HQ2S4hf7M6nXfanernqvv7+R55zp/ktXPrBDJmZARE8Iu63dq6FPk0zIPZrhUxc9LVCJjqqq2PlmsINs+9+MFNRnMrdn38ZrlAQfhCoMQERmtZXI7V/BvqFzBFjii4vW6x6l+8ou562Y9730bVpl4GMviPQNANCpCxEPI/gMhs7gZsmji2h1rYSl7W8+cak8Q8C0yQgMurOyTw9A0Ikgb5ck0plfqOXiO1XLfcjYT6ygkft98t7fOJ5r8QjgojAETDN1Lh3IHu36M3wQh2Y+N0aZnX5RdxzZQk9k5+YMZ+KPxCoEQFndLenJJFpGQLts8s9ZQUsQkcc9uXYIq3beN7biiIqDHR1RMJMfGiF4hALEIGmGhDl5OiZjr0Zrt7xhenlXdH242yoK7riWNbLWtY/4ax8fmLGiQisQaAGBHKtIc9jpkJc9cSWXavbl3IADpblkOl+9gO3jI7IPuqOqyTMLEUvAFeSBzLBINBsA0I8Onq93mCUQlyGjR2FEEvLewvjrT9nRq+xazgQqCWBUi+k6gGz1c5KW009xpgpX4itpqxmyv7p8eduJime+kR5rE7Ewt6vX06haDwaWUbEZxN+s5JA0w2I/VohMf28kK6e/YzNBGro1KJ4oX47IWNhHPwgUDMCQp5vuYRaWzzzr01WX3c0vET78kWTpQcpfufOnXtIvN+NEeGvx2ORN1eyLfHoinYmukcNT37CyEryQCZYBJpuQPK4nOL5rJj4sK6O8IeY6FX59PE/ZvnWuLe5K9Q+KwnovYv7PBsmck5ideQNnnhXRJde53eYy37Qy5XN18FdI3y1GpHfFyqpxuDFGndvPNY+5YeiumLhM5hDaWI6vDA//LOLgC8MiJn/5J1E8nQhWsM8PlPpWKwIPbtX/nLbWAj/IFB7AuLk3HO0ETO3iaEfJWKRj5WqMRFrj8aj4WuMoYz7hKeUfJDiMpnMCAl90q2zMjFM5svxaGRLPBa+RN1x3UuXHmgfwU90hD8Xj4Z/Zoi/Q8RVzSxN+AWOgPGDxj099uNKVPzFNB6b+mG/fnJrVV9g258RPhCoiEDfwFC/Cv5UXdHCTAdoxDcT0cjDiVj41ngsclkiGr4rHgv/hcikmLnoGr9DMmtuGvcOZDcJOSUvyzHTsUx8sbr75aAFzxkT2kyGv8LMb1Re+xY9+XtIDZHnk71qhUb2CVXugaSPCPjCgFgeTk6mfLPclJyA0eaEA4HaEciNjn5CD3b/V7JEptcR8VomulCHJu9k4sXk+Tnnh9qevMMTHeCIZGrwUhH5+nQ2QfM9LLudN+rlwb2e/KUenfYIIcLPBHxjQDZvHdymZyrZUrA0/qGe/sEHS6UhDgRqSWDz1m2/GjW0WvvclmrKVfkXRJyP9qYGv1ZNvqDIJtPZT3GOulTfyubwEnrGjlyG9/Ix+VknhDzfHcnt9T46reVjCRAB3xgQy4yZJrlJLhtsOtzMCaCE8gT6+zN/SKYzHUTO+ULy+FQ51HA8qzI3G5LlyfTgJP13qhKCk9azJbO5N5U5WiS3Ri/TfVVEkqr9b4hkl3J4XsO/1hvsm8SRM54aHnmlHblkMpmxj1gxtahs0WINS1EEAoEj4CsDop1zvTrP502T6ew3a002OZDd6K5L6ym6ll2qTs13V4l8HyklWy5OD1If9JQ1MFg0P1hhGTWteyD7cU/d6cwthfXV2q/b2+musy+VOb8O9Xi5pjKnVFuPHU0kU9lDHXG6xSG9jEM36UHyJ3rA/C8h+oyN121apDJn9KSz+z73au/pubczmR70TNtTiT7JVOa8EmVN65O9venske6yenbs2FWJHoUyyfRQqi+V/XwynU1oeUt6U9kXKYeFGn6t1vF27ac32w/HFeRh9Re/1e96x0TTsQSQgK8MSAD5QeU5QKAvPdibHMhclExnPqgHyRP1gPnhZCpzVZ/Gz4HNn/EmRqMrDtNCikcgTI9p3BxbZt/mwoDMvjbFFoHAjAkkYitX2Xc5OleHI/qzT6FNu8yQ8N+6M+tlv0fccQgHjwAMSPDaDBqDQN0JOE5ohSH+TijEDx44j4bjscgf4h1hz9RClShijPmoW44d2uqOQzh4BEzwVIbGc5QANruBBAxT0VcJ9SbGEcy0tloV7BTwTHyaOx8bx/vWv1sIYd8TgAHxfRNBQRBoPIFRQ57HmIX4RPu2eaXaxGLLD51n5t2j8kX3P0RkR09qaEjjsQScAAxIwBsQ6oNAPQjYR5lJ5MeFZesIZIExoZ/p5azLuiORlxamFfqj0cMXJGKRc1uo9QHNEy5Ms342dI5dwwWIwCSqwoBMAgbRIDDXCQjlPleCwXwmulDm0eOJaHhTPBa+1N4bybtY+JJENLKxjV72qOZbr3JFk6FqHAnR5b392T7rhws+ARiQ4LchtgAE6kIgmd42KOR8dtLCmU9m4s+z4dvzjvhiYjpV3UtK5XFIrkimMpOXVyoT4nxNAAbE180D5WYHgeBuRTI1eLk49CEdOpSeH4wq+9m30/tS2Qsrk4ZUUAjAgASlpaAnCDSJQHIgc2NvOvMKx6F1qsJv1FW0iNCzajjWq1tq306vKBOEAkUABiRQzQVlQaB5BPoGMtfbqUsoR8eJOB/Ry1sXicgGvdm+Se9t3Kf+jURynYavVKOxNpnOLEoOZD+u7uHmaY2a60kgCAakntuPskEABKok0Lsl8/NkevAGvbx1aTKdPSc//1Uqc4L6T+tNZc/S8AVqNG6vsliIB5AADEgAGw0qgwAIgIAfCNTUgGy9pvPE9IbOS+DAAH1glvQB7M9NPZ7ZY6ofDMVkOtTMgGzZ0HWKY/heZr4YDgzQB9AH0Adm3gfsMdUeWyc7gDc7vmYGRJjmN3tjUD8IgAAIzDYCfj621syAtMjzPxShdSLyRbgJBlijL6APoA/MpA/QOnts9atRrJkBOebszPPRs/uuj569+RI4MEAfQB9AH6hFH+i73h5bZ70B8esGQi8QAIG5SQBbXX8CNRuB1F9V1AACIAACIOAnAjAgfmoN6AICIAACASIAAxKgxmqoqqgMBEAABMoQgAEpAwjJIAACIAACpQnAgJTmglgQAAEQaBaBwNQLAxKYpoKiIAACIOAvAjAg/moPaAMCIAACgSEAAxKYpoKilRKAHAiAQGMIwIA0hjNqAQEQAIFZRwAGZNY1KTYIBEAABBpDwGtAGlMvagEBEAABEAg4ARiQgDcg1AcBEACBZhGAAWkWedQLAl4CiAGBQBGAAQlUc0FZEAABEPAPARgQ/7QFNAEBEACBQBGYVQYkUOShLAiAAAgEnAAMSMAbEOqDAAiAQLMIwIA0izzqBYFZRQAbMxcJwIDMxVbHNoMACIBADQjAgNQAIooAARAAgblI4P8BAAD//1FFLC4AAAAGSURBVAMAS8cfDkR1Fw4AAAAASUVORK5CYII="/>
+<h1 class="font-headline-md text-headline-md text-primary font-bold">Vĩnh Hưng</h1>
+<p class="text-label-sm font-label-sm text-secondary opacity-70">Bird's Nest CRM</p>
+</div>
+<nav class="flex-1 flex flex-col gap-1">
+<!-- Active Tab: Tổng quan -->
+<a class="bg-primary/10 text-primary border-l-4 border-primary px-6 py-3 flex items-center gap-3 transition-all scale-[0.98]" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-md text-label-md">Tổng quan</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 hover:text-primary px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-md text-label-md">Cơ hội</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 hover:text-primary px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-label-md text-label-md">Công việc</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 hover:text-primary px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-label-md text-label-md">Khách hàng</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 hover:text-primary px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-label-md text-label-md">Thanh toán</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 hover:text-primary px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md">Cài đặt</span>
+</a>
+</nav>
+<div class="px-6 mt-auto">
+<div class="glass-card rounded-xl p-4 flex items-center gap-3 border border-white/20">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary text-xs font-bold">AD</div>
+<div class="overflow-hidden">
+<p class="text-label-md font-label-md truncate">Admin Vĩnh Hưng</p>
+<p class="text-[10px] text-secondary">Premium Account</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 h-[64px] w-[calc(100%-240px)] ml-[240px] z-40 sidebar-glass border-b border-white/60 flex justify-between items-center px-gutter">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-body-md">search</span>
+<input class="w-full bg-white/50 border border-[#E3D7C8] rounded-full pl-10 pr-4 py-1.5 text-label-md focus:ring-1 focus:ring-primary/50 focus:border-primary transition-all outline-none" placeholder="Tìm kiếm khách hàng, vận đơn..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="relative text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-error rounded-full border-2 border-white"></span>
+</button>
+<div class="h-8 w-px bg-white/60"></div>
+<div class="flex items-center gap-3">
+<span class="font-label-md text-label-md text-on-surface-variant hidden md:inline">Yến Sào Vĩnh Hưng</span>
+<img alt="User Avatar" class="w-8 h-8 rounded-full object-cover border border-primary/20" data-alt="A professional headshot of a refined business professional in a clean, modern studio setting. The lighting is soft and flattering, emphasizing a trustworthy and elegant aesthetic consistent with a premium bird's nest brand. The color palette includes soft neutral tones and warm accents that reflect a high-end SaaS platform design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABu9NPKFd0rP8RAs-PLgsA6IzmjwuM7WLFCV-erTC4NJ81GM-H-enaKwpnQlAU2NbDpwlIuGMPYVUI88y5jPLgvbGOV1brNYvaVHa-iien369m_IiPYHMOMePKutg0RQ2-LYHRAXDF9JhOu97iLQK_Uy4gKxT29l3QuDxqSinYWY2AIY346VDW5PNxTGo6_pt35OG3-HaEnt3aoJPcyHGOrBnwtbQ34kieIZRKVHRDmDGa01j5JmuG80AfdwpANE-Fg95SR2RwQhv0"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-[240px] pt-[64px] p-container-padding-desktop">
+<div class="max-w-7xl mx-auto">
+<!-- Welcome Section -->
+<section class="mb-12">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-2">Chào buổi sáng, Vĩnh Hưng</h2>
+<p class="font-body-lg text-body-lg text-secondary">Dưới đây là thông tin tổng quan về hoạt động kinh doanh của bạn hôm nay.</p>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Metrics Grid -->
+<div class="col-span-12 lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Metric Card 1 -->
+<div class="glass-card rounded-xl p-8 flex flex-col justify-between min-h-[180px]">
+<div class="flex justify-between items-start">
+<div class="p-3 rounded-lg bg-primary-container/10 text-primary">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+</div>
+<span class="text-label-sm font-label-sm text-green-600 bg-green-50 px-2 py-1 rounded">+12.5%</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-secondary uppercase tracking-wider mb-1">Doanh thu tháng</p>
+<h3 class="text-headline-md font-headline-md font-bold text-primary">128.450k</h3>
+</div>
+</div>
+<!-- Metric Card 2 -->
+<div class="glass-card rounded-xl p-8 flex flex-col justify-between min-h-[180px]">
+<div class="flex justify-between items-start">
+<div class="p-3 rounded-lg bg-tertiary-container/10 text-tertiary">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<span class="text-label-sm font-label-sm text-primary bg-primary-fixed px-2 py-1 rounded">Mới</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-secondary uppercase tracking-wider mb-1">Cơ hội mới</p>
+<h3 class="text-headline-md font-headline-md font-bold text-on-background">42</h3>
+</div>
+</div>
+<!-- Metric Card 3 -->
+<div class="glass-card rounded-xl p-8 flex flex-col justify-between min-h-[180px]">
+<div class="flex justify-between items-start">
+<div class="p-3 rounded-lg bg-secondary-container/30 text-secondary">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+</div>
+</div>
+<div>
+<p class="text-label-md font-label-md text-secondary uppercase tracking-wider mb-1">Khách hàng mới</p>
+<h3 class="text-headline-md font-headline-md font-bold text-on-background">15</h3>
+</div>
+</div>
+<!-- Revenue Chart Area (Asymmetric) -->
+<div class="col-span-12 glass-card rounded-xl p-8">
+<div class="flex justify-between items-center mb-8">
+<h4 class="font-headline-md text-body-md font-bold">Biểu đồ doanh thu</h4>
+<div class="flex gap-2">
+<button class="px-3 py-1 rounded-full bg-primary-container text-on-primary text-label-sm font-label-sm">Tuần</button>
+<button class="px-3 py-1 rounded-full text-secondary hover:bg-white/50 text-label-sm font-label-sm">Tháng</button>
+</div>
+</div>
+<div class="h-[240px] w-full flex items-end gap-4 pb-4">
+<div class="flex-1 bg-primary-container/20 rounded-t-lg h-[40%] transition-all hover:bg-primary-container/40 relative group">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">12.4M</div>
+</div>
+<div class="flex-1 bg-primary-container/20 rounded-t-lg h-[65%] transition-all hover:bg-primary-container/40 relative group"></div>
+<div class="flex-1 bg-primary-container/20 rounded-t-lg h-[55%] transition-all hover:bg-primary-container/40 relative group"></div>
+<div class="flex-1 bg-primary-container rounded-t-lg h-[90%] transition-all hover:opacity-80 relative group"></div>
+<div class="flex-1 bg-primary-container/20 rounded-t-lg h-[75%] transition-all hover:bg-primary-container/40 relative group"></div>
+<div class="flex-1 bg-primary-container/20 rounded-t-lg h-[45%] transition-all hover:bg-primary-container/40 relative group"></div>
+<div class="flex-1 bg-primary-container/20 rounded-t-lg h-[60%] transition-all hover:bg-primary-container/40 relative group"></div>
+</div>
+<div class="flex justify-between text-label-sm font-label-sm text-secondary pt-4 border-t border-white/40">
+<span>Thứ 2</span><span>Thứ 3</span><span>Thứ 4</span><span>Thứ 5</span><span>Thứ 6</span><span>Thứ 7</span><span>CN</span>
+</div>
+</div>
+</div>
+<!-- Recent Activities (Right Side) -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter">
+<div class="glass-card rounded-xl p-8 flex-1">
+<div class="flex justify-between items-center mb-6">
+<h4 class="font-headline-md text-body-md font-bold">Hoạt động gần đây</h4>
+<button class="text-primary text-label-sm font-label-sm hover:underline">Tất cả</button>
+</div>
+<div class="space-y-6">
+<!-- Activity Item -->
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary scale-75" data-icon="shopping_cart">shopping_cart</span>
+</div>
+<div class="flex-1 pb-6 border-b border-[#E3D7C8]">
+<p class="text-label-md font-label-md"><span class="font-bold">Đơn hàng mới #8821</span> từ Nguyễn Văn An</p>
+<p class="text-label-sm font-label-sm text-secondary mt-1">15 phút trước • 3.200.000đ</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-tertiary-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary scale-75" data-icon="person_add">person_add</span>
+</div>
+<div class="flex-1 pb-6 border-b border-[#E3D7C8]">
+<p class="text-label-md font-label-md">Khách hàng <span class="font-bold">Trần Thị Bé</span> vừa đăng ký</p>
+<p class="text-label-sm font-label-sm text-secondary mt-1">1 giờ trước</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary scale-75" data-icon="verified">verified</span>
+</div>
+<div class="flex-1 pb-6 border-b border-[#E3D7C8]">
+<p class="text-label-md font-label-md">Thanh toán hoàn tất cho <span class="font-bold">Hợp đồng #102</span></p>
+<p class="text-label-sm font-label-sm text-secondary mt-1">3 giờ trước • 15.000.000đ</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-error-container/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error scale-75" data-icon="priority_high">priority_high</span>
+</div>
+<div class="flex-1 pb-6 border-b border-[#E3D7C8]">
+<p class="text-label-md font-label-md">Nhắc nhở: <span class="font-bold">Giao hàng</span> cho chị Mai</p>
+<p class="text-label-sm font-label-sm text-secondary mt-1">4 giờ trước</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Action Card -->
+<div class="bg-primary-container rounded-xl p-8 text-on-primary shadow-lg shadow-primary-container/20">
+<h5 class="font-headline-md text-body-md font-bold mb-2">Mở rộng kinh doanh?</h5>
+<p class="text-label-md font-label-md mb-6 opacity-90">Tạo chiến dịch tiếp thị mới cho các khách hàng thân thiết của bạn.</p>
+<button class="w-full bg-white text-primary font-bold py-3 rounded-lg hover:bg-opacity-90 transition-all">Tạo chiến dịch</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button - Contextual for Dashboard -->
+<button class="fixed bottom-10 right-10 w-14 h-14 bg-primary-container text-on-primary rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-transform active:scale-95 z-50">
+<span class="material-symbols-outlined text-2xl" data-icon="add">add</span>
+</button>
+</body></html>

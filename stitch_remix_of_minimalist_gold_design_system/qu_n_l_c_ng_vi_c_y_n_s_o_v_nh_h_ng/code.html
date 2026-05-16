@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#ece1d1",
+                        "on-surface": "#1f1b15",
+                        "primary-container": "#c89a3d",
+                        "on-surface-variant": "#4f4637",
+                        "background": "#fff8f3",
+                        "inverse-on-surface": "#f9efe5",
+                        "on-tertiary-container": "#00386e",
+                        "secondary-container": "#e9dece",
+                        "on-primary-fixed-variant": "#5d4200",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#7ba3e1",
+                        "tertiary": "#355f99",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#eae1d7",
+                        "surface-container-high": "#f0e7dc",
+                        "secondary": "#645e51",
+                        "secondary-fixed-dim": "#cfc5b6",
+                        "on-error-container": "#93000a",
+                        "outline": "#817665",
+                        "surface-bright": "#fff8f3",
+                        "surface-container-low": "#fcf2e8",
+                        "surface": "#fff8f3",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#d2c5b1",
+                        "surface-tint": "#7b5800",
+                        "primary": "#7b5800",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#343029",
+                        "on-tertiary-fixed": "#001c3b",
+                        "on-primary-container": "#4b3400",
+                        "primary-fixed": "#ffdea6",
+                        "inverse-primary": "#f1bf5e",
+                        "on-secondary-fixed": "#201b11",
+                        "on-primary-fixed": "#271900",
+                        "on-background": "#1f1b15",
+                        "tertiary-fixed-dim": "#a7c8ff",
+                        "primary-fixed-dim": "#f1bf5e",
+                        "on-secondary-fixed-variant": "#4c463a",
+                        "tertiary-fixed": "#d5e3ff",
+                        "on-secondary-container": "#696255",
+                        "surface-dim": "#e2d9cf",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#f6ece2",
+                        "on-tertiary-fixed-variant": "#17477f",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#eae1d7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "80px",
+                        "element-gap": "16px",
+                        "unit": "8px",
+                        "container-padding-mobile": "24px",
+                        "container-padding-desktop": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "300"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "300"}],
+                        "label-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-screen w-[240px] border-r border-white/60 bg-white/15 backdrop-blur-[12px] flex flex-col h-full py-gutter z-50">
+<div class="px-6 mb-10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="nest_eco_friendly">SelectionAll</span>
+</div>
+<div>
+<h1 class="font-headline-md text-headline-md text-primary font-bold leading-none">Vĩnh Hưng</h1>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant">Bird's Nest CRM</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="text-on-surface-variant hover:bg-white/10 px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-body-md text-body-md">Tổng quan</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-body-md text-body-md">Cơ hội</span>
+</a>
+<a class="bg-primary/10 text-primary border-l-4 border-primary px-6 py-3 flex items-center gap-3 transition-all active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-body-md text-body-md">Công việc</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-body-md text-body-md">Khách hàng</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-body-md text-body-md">Thanh toán</span>
+</a>
+<a class="text-on-surface-variant hover:bg-white/10 px-6 py-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-body-md text-body-md">Cài đặt</span>
+</a>
+</nav>
+<div class="px-6 mt-auto">
+<div class="glass-card p-4 rounded-xl flex items-center gap-3">
+<img alt="User Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="A professional studio portrait of a modern business professional with a warm, approachable smile. The lighting is soft and flattering, creating a premium light-mode aesthetic. The background is a clean, minimalist off-white with subtle glassmorphic blur effects, consistent with a high-end SaaS platform's profile interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8j9eCvlbyUp45wX8bMn4Dr1byMom5J1YaQLRAEmKYlgTvNEUhr8_sTrVSN9OLpaGk1oQQgi-yA_B6dyv29QPjOAF0IbHJwisb-DkHmoCrtHuHjeFLgm0l9OfexeWy_DcBn18McBsBYCIaFOq24hi8z2T7m2w9EDRTp9JFSvD4_cHQjoloLA8225ICFr6J8qsXZpTxW7cyVinehboHzsmyPCVi4-Xly6lBPikIq0Jt5q4swymelPIfnotnqBuhcww_FB-zvXXj2Na5"/>
+<div class="overflow-hidden">
+<p class="text-label-md font-bold truncate">Admin Vĩnh Hưng</p>
+<p class="text-[11px] text-on-surface-variant truncate">vinhhung@yensao.vn</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 h-[64px] z-40 bg-white/15 backdrop-blur-[12px] border-b border-white/60 flex justify-between items-center px-gutter w-[calc(100%-240px)] ml-[240px]">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative max-w-md w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-white/50 border border-outline-variant rounded-full focus:ring-1 focus:ring-primary/50 outline-none transition-all text-body-md" placeholder="Tìm kiếm công việc..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-on-surface-variant hover:text-primary transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<h2 class="font-headline-md text-headline-md text-primary font-bold">Yến Sào Vĩnh Hưng</h2>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-[240px] pt-[64px] min-h-screen bg-[#F9F5EE]">
+<!-- Page Header & Filters -->
+<div class="px-gutter py-8">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-1">Quản lý Công việc</h1>
+<p class="text-body-md text-on-surface-variant">Theo dõi và quản lý tiến độ công việc hàng ngày.</p>
+</div>
+<button class="bg-[#C89A3D] text-white px-6 py-3 rounded-lg font-label-md flex items-center gap-2 hover:opacity-90 transition-opacity active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                    Thêm công việc
+                </button>
+</div>
+<!-- Filter Tabs -->
+<div class="flex items-center gap-2 border-b border-outline-variant/30 mb-8 overflow-x-auto pb-1">
+<button class="px-6 py-3 font-label-md text-primary border-b-2 border-primary whitespace-nowrap">Hôm nay</button>
+<button class="px-6 py-3 font-label-md text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">Tuần này</button>
+<button class="px-6 py-3 font-label-md text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">Quá hạn</button>
+<button class="px-6 py-3 font-label-md text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">Tất cả</button>
+</div>
+<!-- Tasks List -->
+<div class="space-y-4">
+<!-- Header row for context -->
+<div class="grid grid-cols-12 px-6 py-2 text-label-sm text-on-surface-variant/60 uppercase tracking-wider">
+<div class="col-span-5 flex items-center gap-12">
+<span class="ml-10">Tên công việc &amp; Khách hàng</span>
+</div>
+<div class="col-span-2">Trạng thái</div>
+<div class="col-span-2">Độ ưu tiên</div>
+<div class="col-span-2">Hạn chót</div>
+<div class="col-span-1 text-right"></div>
+</div>
+<!-- Task Item 1 -->
+<div class="grid grid-cols-12 items-center px-6 py-5 glass-card rounded-xl hover:shadow-sm transition-all group">
+<div class="col-span-5 flex items-center gap-4">
+<div class="relative flex items-center">
+<input class="w-6 h-6 rounded-full border-2 border-outline text-primary focus:ring-primary cursor-pointer" type="checkbox"/>
+</div>
+<div class="ml-4">
+<h3 class="font-label-md text-on-surface font-semibold">Gọi điện tư vấn gói đại lý</h3>
+<p class="text-label-sm text-on-surface-variant">Trần Hoàng Long</p>
+</div>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-tertiary/10 text-tertiary backdrop-blur-sm border border-tertiary/20">
+                            Đang làm
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-[#D96C3F]/10 text-[#D96C3F] border border-[#D96C3F]/20">
+                            Cao
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="text-body-md text-on-surface font-medium">Hôm nay</span>
+</div>
+<div class="col-span-1 text-right">
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Task Item 2 -->
+<div class="grid grid-cols-12 items-center px-6 py-5 glass-card rounded-xl hover:shadow-sm transition-all group">
+<div class="col-span-5 flex items-center gap-4">
+<input class="w-6 h-6 rounded-full border-2 border-outline text-primary focus:ring-primary cursor-pointer" type="checkbox"/>
+<div class="ml-4">
+<h3 class="font-label-md text-on-surface font-semibold">Gửi báo giá yến tinh chế loại 1</h3>
+<p class="text-label-sm text-on-surface-variant">Lê Thị Minh Khai</p>
+</div>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-secondary/10 text-secondary backdrop-blur-sm border border-secondary/20">
+                            Cần làm
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-on-surface-variant/10 text-on-surface-variant border border-on-surface-variant/20">
+                            Trung bình
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="text-body-md text-on-surface">28/10</span>
+</div>
+<div class="col-span-1 text-right">
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Task Item 3 (Overdue) -->
+<div class="grid grid-cols-12 items-center px-6 py-5 glass-card rounded-xl hover:shadow-sm transition-all group border-l-4 border-error/50">
+<div class="col-span-5 flex items-center gap-4">
+<input class="w-6 h-6 rounded-full border-2 border-error/50 text-error focus:ring-error cursor-pointer" type="checkbox"/>
+<div class="ml-4">
+<h3 class="font-label-md text-on-surface font-semibold">Hẹn thử yến sào cao cấp</h3>
+<p class="text-label-sm text-on-surface-variant">Công ty TNHH VietLogistics</p>
+</div>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-secondary/10 text-secondary backdrop-blur-sm border border-secondary/20">
+                            Cần làm
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-[#D96C3F]/10 text-[#D96C3F] border border-[#D96C3F]/20">
+                            Cao
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="text-body-md text-error font-bold">25/10 (Quá hạn)</span>
+</div>
+<div class="col-span-1 text-right">
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Task Item 4 -->
+<div class="grid grid-cols-12 items-center px-6 py-5 glass-card rounded-xl hover:shadow-sm transition-all group">
+<div class="col-span-5 flex items-center gap-4">
+<input class="w-6 h-6 rounded-full border-2 border-outline text-primary focus:ring-primary cursor-pointer" type="checkbox"/>
+<div class="ml-4">
+<h3 class="font-label-md text-on-surface font-semibold">Kiểm tra thanh toán đơn hàng #102</h3>
+<p class="text-label-sm text-on-surface-variant">Nguyễn Văn An</p>
+</div>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-tertiary/10 text-tertiary backdrop-blur-sm border border-tertiary/20">
+                            Đang làm
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-outline/10 text-outline border border-outline/20">
+                            Thấp
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="text-body-md text-on-surface">30/10</span>
+</div>
+<div class="col-span-1 text-right">
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Task Item 5 -->
+<div class="grid grid-cols-12 items-center px-6 py-5 glass-card rounded-xl hover:shadow-sm transition-all group">
+<div class="col-span-5 flex items-center gap-4">
+<input class="w-6 h-6 rounded-full border-2 border-outline text-primary focus:ring-primary cursor-pointer" type="checkbox"/>
+<div class="ml-4">
+<h3 class="font-label-md text-on-surface font-semibold">Xác nhận lịch giao hàng</h3>
+<p class="text-label-sm text-on-surface-variant">Võ Hoàng Yến</p>
+</div>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-secondary/10 text-secondary backdrop-blur-sm border border-secondary/20">
+                            Cần làm
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-[12px] font-medium bg-on-surface-variant/10 text-on-surface-variant border border-on-surface-variant/20">
+                            Trung bình
+                        </span>
+</div>
+<div class="col-span-2">
+<span class="text-body-md text-on-surface">Ngày mai</span>
+</div>
+<div class="col-span-1 text-right">
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty state filler illustration/image -->
+<div class="mt-16 flex flex-col items-center justify-center py-12 opacity-40">
+<img alt="Tasks illustration" class="w-48 h-48 object-contain mix-blend-multiply" data-alt="A stylized minimalist workspace top-down view with a digital tablet showing a task list, a cup of coffee, and clean lines. The image follows a high-key lighting style with warm, neutral tones of cream and beige, perfectly matching a serene CRM interface design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtCTWpMnSvcY0DQH_Ns6PMQ2OjeTkZfEpVuTTtJhVx2DPM-7smQNnYpmvYzZqUJ7dCwVtpzvR0_xtE2nGC6gksAgcXFdRWs-G1cEQ7v2qJSOqMSRcEZssbzIpVHzbcyjDEbtPXpDTBlvfsaa9eqDsQRRDi_wO-bmVrQbjb3V7W_UyHoKYsfmr314tb9V6_DjThZh6a8rxM035pdVC__78RTfOFDPAtuhsJSAGmlsVw6BUKcy6XVYz5em53SqYuB4XgAWnKlqaRom3j"/>
+<p class="text-body-md mt-4">Tất cả công việc đã được liệt kê</p>
+</div>
+</div>
+</main>
+</body></html>
